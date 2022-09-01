@@ -44,3 +44,18 @@ Miten usein riski todennäköisesti realisoituu esim.
 * N. viiden vuoden sisällä 1 pistettä
 * Vuoden-pari välein 2 pistettä
 * Useammin 3 pistettä
+
+
+![2](https://user-images.githubusercontent.com/97281070/187873002-2530f094-3b32-4a3d-b91c-1c2ca91c0b24.png)
+
+
+orgaanisaation ylin johto määrittelee riskin rajat eli kuinka yleinen tai vaikutusiltaan suuri riski voidaan hyväksyä.
+
+## Riskeihin varautuminen 
+riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastan 3:lla tavalla 
+
+* Hyväksytään riski, otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimmäisen harvinainen
+* Pienenetään riskiä, tehdään varotoimipiteitä, ettei vahinko sattuisi > varaudutaan
+* Siirretään riski jonkun muun kannettavaksi > ulkoistaminen tai vastuuvakuutukset
+
+
