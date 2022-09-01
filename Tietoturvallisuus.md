@@ -6,8 +6,8 @@ Tietoturvan klassiseen määritelmään kuuluu 3 osa-aluetta:
 
 Nykyisin ajatellaan, että näiden lisäksi on huolehdittava myös
 
-4.Pääsynvalvonnasta (Access control)
-5.Kiistämättömyyden (Nonrepudiation)
+4. Pääsynvalvonnasta (Access control)
+5. Kiistämättömyyden (Nonrepudiation)
 
 ## Luottamuksellisuus
 Tiedot ovat vain niihin oikeutettuja henkilöiden käytössä. -> käyttöoikeuksien hallinta 
@@ -36,3 +36,11 @@ Mitä vahingon tapahtumien aiheuttaa organisaatiolle. Luokitus apuna:
 * Sietämätön riski
 
 Luokitus voi olla moniporttinen tai yksinkertaistettu, kuten edellä.
+
+## Riskin realistoituminen todennäköisyys 
+Miten usein riski todennäköisesti realisoituu esim.
+
+* Äärimmäisen harvoin 0 pistettä 
+* N. viiden vuoden sisällä 1 pistettä
+* Vuoden-pari välein 2 pistettä
+* Useammin 3 pistettä
