@@ -58,4 +58,16 @@ riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastan 3:lla tavalla
 * Pienenetään riskiä, tehdään varotoimipiteitä, ettei vahinko sattuisi > varaudutaan
 * Siirretään riski jonkun muun kannettavaksi > ulkoistaminen tai vastuuvakuutukset
 
+# RASEKO:n tietojärjestelmät 
 
+Rasekolla on n. 400 yksityistä työasemaa, joitakin omia palvelimia sekä pilveen sijoitettuja tietojärjestelmiä. RASEKO:n tietotekniset palvelut 
+ylläpitävät kampusalueen verkkoja. Intenet-yhteyksiä vastaa 3 vuoden välein kilpailutettava operaattori.
+
+
+![Rasekontietojärjestelmä](https://user-images.githubusercontent.com/97281070/187894921-a44e02e9-0f9b-4120-979d-9081651cb270.png)
+
+## Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä: 
+* "Mikä tapahtuma voisi vaarantaa tietoturvallisuuden?"
+* "Mihin tietoturvallisuuden osa-alueeseen tai -alueisiin se vaikuttaisi?"
+
+Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
