@@ -27,3 +27,10 @@ Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niide
 
 2. Ryvästämällä palvelimia (clustering): samat tiedot tallenetaan eri palvelimen muodostemaan ryväkseen eli klusteriin. Tiedot voidaan
 tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeenm josta tiedot kopioidaan muihin palvelimiin (relpikonti, replicotion)
+
+3. Tapahtumakäsittelyä (transaction) tukevia tietokantoja käyttämällä: Tietokantaan tehdyt muutokset (CUD, Create, Update) kirjoitetaan
+tietokantatiedoston (database file) lisäksi erilliseen taphtumalokitiedostoon ( transaction log), joka sijoitetaan eri fyysiselle levylle tai 
+palvelimelle kuin varsinaisen tietokanta.
+
+^^palutus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaalikopiot + häntäloki (tail log)^^, varmistus median sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
+
