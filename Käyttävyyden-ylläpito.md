@@ -1,0 +1,22 @@
+# Käyttävyyden ylläpito
+
+## Varmuuskopioi 
+Vasmuuskopioinnin suunnittelussa huomioitava
+
+1. Media johon varmistetaan: nauhat, levyt, pilvipalvelut
+2. Miten usein varmuuskopiot tehdään, kuinka kauan varmistaminen kestää > varmuuskopiointistrategiat
+
+* Täysivarmistus (Full backup): kaikki tiedot varmistetaan ja kaikkien tiedostojen arkistointiatribuutti asetetaan
+* Differentiaalivarmistus (differintal backup): kaikki edellisen täysivarmistuksen jälkeen muuttuneet tiedostot varmistetaan, muttei merkitä
+varmistettavaksi 
+* inkrementalisuus (incremental backup): edellisen varmistuksen jälkeen muuttuneet tai lisätyt tiedostot varmistetaan ja merkitään varmisstetaviksi.
+
+Palauttaminen: 
+
+Differentaalivarmistusstategiassa palautetaan ensin täysivarmistus ja sitten viimeinen differentiaalivarmistus. Ajan myötä differenttaalivarmistuten
+ottamiseen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää siloin, kun varmistusta ollaan ottamassa.
+
+inkrementaalivarmistuksessa palautetaan ensin täysivarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäiseen 
+inkrementaalivvarmistuksessa vaalima aika pysyy "Lyhyenä" mutta palautusaika yleensä pidempi kun differentimentaalivarmistus tekniikassa.
+
+### Miter hoidetaan varmistusten välillä lisäys tai muutetut tiedot.
