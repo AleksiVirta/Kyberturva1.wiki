@@ -23,3 +23,7 @@ inkrementaalivvarmistuksessa vaalima aika pysyy "Lyhyenä" mutta palautusaika yl
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
 1. Vikasietoisilla levyalijärjestelmillä -> **RAID** (Redudant Array of Inexpensive Disks), esim. peilaus (mirroring) tai kahdennus (cuplexing)
+[Raid-tasot wikipediassa](https://fi.wikipedia.org/wiki/RAID_(tietotekniikka)
+
+2. Ryvästämällä palvelimia (clustering): samat tiedot tallenetaan eri palvelimen muodostemaan ryväkseen eli klusteriin. Tiedot voidaan
+tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeenm josta tiedot kopioidaan muihin palvelimiin (relpikonti, replicotion)
