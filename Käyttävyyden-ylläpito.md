@@ -20,3 +20,6 @@ inkrementaalivarmistuksessa palautetaan ensin täysivarmistus ja kaikki inkremen
 inkrementaalivvarmistuksessa vaalima aika pysyy "Lyhyenä" mutta palautusaika yleensä pidempi kun differentimentaalivarmistus tekniikassa.
 
 ### Miter hoidetaan varmistusten välillä lisäys tai muutetut tiedot.
+
+Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
+1. Vikasietoisilla levyalijärjestelmillä -> **RAID** (Redudant Array of Inexpensive Disks), esim. peilaus (mirroring) tai kahdennus (cuplexing)
